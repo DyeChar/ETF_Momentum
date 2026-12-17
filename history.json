@@ -1,6 +1,6 @@
 {
   "last_result": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "ranking": [
       {
         "code": "sh510300",
@@ -34,7 +34,7 @@
     "recommend_cash": false
   },
   "stop_loss_history": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "target": "sh563300",
     "target_slow_score": 0.7058383314507896,
     "target_fast_score": 0.028998210685406058,
